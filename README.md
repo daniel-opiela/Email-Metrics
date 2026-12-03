@@ -1,34 +1,79 @@
-# 📧 Email Marketing Metrics Dashboard
 
-Interaktywny dashboard analityczny stworzony w **Tableau Public**, przeznaczony do monitorowania skuteczności kampanii e-mail marketingowych. Projekt analizuje kluczowe wskaźniki zaangażowania odbiorców (KPI) w okresie od listopada 2020 r. do lutego 2021 r.
+# Email Marketing Metrics Dashboard
 
----
+## Project Overview
 
-### 🔗 Interaktywny Dashboard
-Kliknij poniższy obrazek, aby otworzyć i przeanalizować pełną, interaktywną wersję w **Tableau Public**:
+An interactive Tableau dashboard designed to monitor
+email marketing performance and customer engagement
+between November 2020 and February 2021.
 
-[![Podgląd Dashboardu](dashboard-preview.png)](https://public.tableau.com/app/profile/daniel.opiela/viz/EmailMetrics_17865249497550/EmailMetrics)
+This educational project was developed as part of
+the Mate Academy Data Analytics program.
 
-> **Link bezpośredni:** [Email Metrics on Tableau Public](https://public.tableau.com/app/profile/daniel.opiela/viz/EmailMetrics_17865249497550/EmailMetrics)
+## Business Objectives
 
----
+- Monitor email marketing campaign performance.
+- Analyze customer engagement over time.
+- Compare engagement metrics across countries.
+- Identify areas for campaign optimization.
 
-### 📊 Kluczowe Wskaźniki Efektywności (KPI)
+## Dashboard Preview
 
-* **Open Rate:** `35.49%` – ogólny wskaźnik otwarć wiadomości e-mail.
-* **CTOR (Click-to-Open Rate):** `10.86%` – odsetek użytkowników, którzy kliknęli w link po otwarciu wiadomości.
-* **Click Rate:** `3.85%` – ogólny współczynnik klikalności w odniesieniu do wszystkich wysłanych e-maili.
+![Email Marketing Dashboard](email-metrics-dashboard.png)
 
----
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/daniel.opiela/viz/EmailMetrics_17865249497550/EmailMetrics)
 
-### 🔍 Zakres i Funkcjonalności
+## Key Performance Indicators (KPIs)
 
-* **Analiza czasowa (Date Trends):** Monitorowanie zmian wskaźników Open Rate i CTOR w ujęciu dziennym i miesięcznym (zakres dat: `11/01/2020 – 02/28/2021`).
-* **Segmentacja geograficzna (Country):** Porównanie zaangażowania odbiorców w rozbiciu na poszczególne kraje.
-* **Filtrowanie interaktywne:** Możliwość filtrowania danych według konkretnych lat (`2020`, `2021`) oraz zakresów dat za pomocą suwaków.
+| Metric | Value |
+|---|---:|
+| Open Rate | 35.49% |
+| Click-to-Open Rate (CTOR) | 10.86% |
+| Click Rate | 3.85% |
 
----
+## Key Business Insights
 
-### 🛠️ Użyte Narzędzia
-* **Tableau Public** – budowa i wizualizacja interaktywnego dashboardu
-* **Git & GitHub** – dokumentacja oraz prezentacja projektu w portfolio
+- The United States recorded the highest email volume.
+- Customer engagement showed an overall downward
+  trend during the analyzed period.
+- Email opening rates were significantly higher
+  than click rates.
+- Engagement metrics varied across countries.
+
+## Business Recommendations
+
+- Test different email subject lines.
+- Evaluate email content and calls to action.
+- Investigate the decline in customer engagement.
+- Consider country-specific audience segmentation.
+
+These recommendations require further analysis
+and testing before implementation.
+
+## Dashboard Features
+
+- Daily engagement trend analysis
+- Geographic performance comparison
+- Email marketing KPI monitoring
+- Interactive country, date and year filters
+
+## Tools and Technologies
+
+- Tableau Public
+- Data Visualization
+- Business Intelligence
+- Marketing Analytics
+- GitHub
+
+## Skills Demonstrated
+
+- Marketing data analysis
+- KPI interpretation
+- Time series analysis
+- Geographic segmentation
+- Interactive dashboard development
+- Project documentation
+
+## Project Status
+
+Completed educational project - Mate Academy.
